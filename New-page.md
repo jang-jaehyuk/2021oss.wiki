@@ -4,10 +4,10 @@ page test
 
 `printf("hello world");`
 
-#name
-##jang jae hyuk
-#studentnumber
-##201946527
+# name
+## jang jae hyuk
+# studentnumber
+## 201946527
 
 * jbnu
 [homepage](https://cse.chonbuk.ac.kr/cse/index.do)
